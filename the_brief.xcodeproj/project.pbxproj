@@ -6,6 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7877582A2FE9981100E4CD7F /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 787758292FE9981100E4CD7F /* Auth */; };
+		7877582C2FE9981100E4CD7F /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 7877582B2FE9981100E4CD7F /* Functions */; };
+		7877582E2FE9981100E4CD7F /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 7877582D2FE9981100E4CD7F /* PostgREST */; };
+		787758302FE9981100E4CD7F /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 7877582F2FE9981100E4CD7F /* Realtime */; };
+		787758322FE9981100E4CD7F /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 787758312FE9981100E4CD7F /* Storage */; };
+		787758342FE9981100E4CD7F /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 787758332FE9981100E4CD7F /* Supabase */; };
+		787758372FE9982B00E4CD7F /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 787758362FE9982B00E4CD7F /* Kingfisher */; };
+		7877583A2FE9986200E4CD7F /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 787758392FE9986200E4CD7F /* FirebaseAnalytics */; };
+		7877583C2FE9986200E4CD7F /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 7877583B2FE9986200E4CD7F /* FirebaseCrashlytics */; };
+		7877583F2FE9988200E4CD7F /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 7877583E2FE9988200E4CD7F /* Lottie */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		787757BD2FE8B09400E4CD7F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -23,15 +36,52 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		787758272FE9973000E4CD7F /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		787757AD2FE8B09300E4CD7F /* the_brief.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = the_brief.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		787757BC2FE8B09400E4CD7F /* the_briefTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = the_briefTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		787757C62FE8B09400E4CD7F /* the_briefUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = the_briefUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		78BB80892FEC79B100C8C4B1 /* Exceptions for "the_brief" folder in "the_brief" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Modules/Feed/Components/ArticleRowView.swift,
+			);
+			target = 787757AC2FE8B09300E4CD7F /* the_brief */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		78BB808A2FEC79B100C8C4B1 /* Exceptions for "the_brief" folder in "Copy Bundle Resources" phase from "the_brief" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 787757AB2FE8B09300E4CD7F /* Resources */;
+			membershipExceptions = (
+				Modules/Feed/Components/ArticleRowView.swift,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		787757AF2FE8B09300E4CD7F /* the_brief */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				78BB80892FEC79B100C8C4B1 /* Exceptions for "the_brief" folder in "the_brief" target */,
+				78BB808A2FEC79B100C8C4B1 /* Exceptions for "the_brief" folder in "Copy Bundle Resources" phase from "the_brief" target */,
+			);
 			path = the_brief;
 			sourceTree = "<group>";
 		};
@@ -52,6 +102,16 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7877582E2FE9981100E4CD7F /* PostgREST in Frameworks */,
+				7877582C2FE9981100E4CD7F /* Functions in Frameworks */,
+				7877583A2FE9986200E4CD7F /* FirebaseAnalytics in Frameworks */,
+				787758372FE9982B00E4CD7F /* Kingfisher in Frameworks */,
+				787758342FE9981100E4CD7F /* Supabase in Frameworks */,
+				7877583F2FE9988200E4CD7F /* Lottie in Frameworks */,
+				7877582A2FE9981100E4CD7F /* Auth in Frameworks */,
+				7877583C2FE9986200E4CD7F /* FirebaseCrashlytics in Frameworks */,
+				787758322FE9981100E4CD7F /* Storage in Frameworks */,
+				787758302FE9981100E4CD7F /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +138,7 @@
 				787757AF2FE8B09300E4CD7F /* the_brief */,
 				787757BF2FE8B09400E4CD7F /* the_briefTests */,
 				787757C92FE8B09400E4CD7F /* the_briefUITests */,
+				7877580D2FE996EF00E4CD7F /* Frameworks */,
 				787757AE2FE8B09300E4CD7F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -92,6 +153,13 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		7877580D2FE996EF00E4CD7F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -102,6 +170,7 @@
 				787757A92FE8B09300E4CD7F /* Sources */,
 				787757AA2FE8B09300E4CD7F /* Frameworks */,
 				787757AB2FE8B09300E4CD7F /* Resources */,
+				787758272FE9973000E4CD7F /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -112,6 +181,16 @@
 			);
 			name = the_brief;
 			packageProductDependencies = (
+				787758292FE9981100E4CD7F /* Auth */,
+				7877582B2FE9981100E4CD7F /* Functions */,
+				7877582D2FE9981100E4CD7F /* PostgREST */,
+				7877582F2FE9981100E4CD7F /* Realtime */,
+				787758312FE9981100E4CD7F /* Storage */,
+				787758332FE9981100E4CD7F /* Supabase */,
+				787758362FE9982B00E4CD7F /* Kingfisher */,
+				787758392FE9986200E4CD7F /* FirebaseAnalytics */,
+				7877583B2FE9986200E4CD7F /* FirebaseCrashlytics */,
+				7877583E2FE9988200E4CD7F /* Lottie */,
 			);
 			productName = the_brief;
 			productReference = 787757AD2FE8B09300E4CD7F /* the_brief.app */;
@@ -195,6 +274,12 @@
 			);
 			mainGroup = 787757A42FE8B09300E4CD7F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				787758352FE9982B00E4CD7F /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				787758382FE9986200E4CD7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				7877583D2FE9988200E4CD7F /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 787757AE2FE8B09300E4CD7F /* Products */;
 			projectDirPath = "";
@@ -322,7 +407,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -380,7 +465,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -400,6 +485,7 @@
 				DEVELOPMENT_TEAM = MC3734HMR9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIAppFonts = "SourceSerif4-Regular.ttf SourceSerif4-SemiBold.ttf SourceSerif4-Bold.ttf SourceSerif4-Italic.ttf Inter-Regular.ttf Inter-Medium.ttf Inter-Bold.ttf";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +518,7 @@
 				DEVELOPMENT_TEAM = MC3734HMR9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIAppFonts = "SourceSerif4-Regular.ttf SourceSerif4-SemiBold.ttf SourceSerif4-Bold.ttf SourceSerif4-Italic.ttf Inter-Regular.ttf Inter-Medium.ttf Inter-Bold.ttf";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -578,6 +665,94 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+		787758352FE9982B00E4CD7F /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.10.0;
+			};
+		};
+		787758382FE9986200E4CD7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.15.0;
+			};
+		};
+		7877583D2FE9988200E4CD7F /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		787758292FE9981100E4CD7F /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		7877582B2FE9981100E4CD7F /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		7877582D2FE9981100E4CD7F /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		7877582F2FE9981100E4CD7F /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		787758312FE9981100E4CD7F /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		787758332FE9981100E4CD7F /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758282FE9981100E4CD7F /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		787758362FE9982B00E4CD7F /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758352FE9982B00E4CD7F /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		787758392FE9986200E4CD7F /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758382FE9986200E4CD7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		7877583B2FE9986200E4CD7F /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 787758382FE9986200E4CD7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		7877583E2FE9988200E4CD7F /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7877583D2FE9988200E4CD7F /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 787757A52FE8B09300E4CD7F /* Project object */;
 }
